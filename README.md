@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0143-reorder-list) |
 | [0189-rotate-array](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0283-move-zeroes) |
@@ -490,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0143-reorder-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0143-reorder-list) |
 | [0496-next-greater-element-i](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
@@ -631,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0141-linked-list-cycle](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0143-reorder-list) |
 ## Recursion
 |  |
 | ------- |
@@ -640,6 +643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0060-permutation-sequence) |
+| [0143-reorder-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0143-reorder-list) |
 ## Manacher
 |  |
 | ------- |
