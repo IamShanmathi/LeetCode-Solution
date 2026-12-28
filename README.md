@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0208-implement-trie-prefix-tree) |
@@ -586,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0146-lru-cache) |
 | [0208-implement-trie-prefix-tree](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0208-implement-trie-prefix-tree) |
 | [0295-find-median-from-data-stream](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0295-find-median-from-data-stream) |
 ## Backtracking
@@ -642,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0146-lru-cache) |
 ## Recursion
 |  |
 | ------- |
@@ -690,4 +693,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
