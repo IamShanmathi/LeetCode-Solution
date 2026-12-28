@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0189-rotate-array) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
+| [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0268-missing-number) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0208-implement-trie-prefix-tree) |
@@ -704,4 +707,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0146-lru-cache) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
