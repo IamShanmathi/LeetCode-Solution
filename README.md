@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0152-maximum-product-subarray) |
+| [0164-maximum-gap](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0198-house-robber) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0229-majority-element-ii) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0164-maximum-gap) |
 | [0287-find-the-duplicate-number](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0287-find-the-duplicate-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -733,4 +736,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0181-employees-earning-more-than-their-managers](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0184-department-highest-salary) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/IamShanmathi/LeetCode-Solution/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
